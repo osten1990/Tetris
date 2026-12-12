@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Brick Game</string>
+    <string name="score_label">SCORE</string>
+    <string name="hi_score_label">HI-SCORE</string>
+    <string name="level_label">LEVEL</string>
+    <string name="speed_label">SPEED</string>
+    <string name="settings_sound">Sound: %1$s</string>
+    <string name="on">ON</string>
+    <string name="off">OFF</string>
+    <string name="dev_info">Brick Game ver. 2.0 developed by Osten</string>
+</resources>

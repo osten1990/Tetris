@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/menu_background"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BRICK GAME"
+        android:textColor="@color/primary_text"
+        android:textSize="44sp"
+        android:textStyle="bold"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="64dp"
+        android:gravity="center"
+        android:maxLines="1" />
+
+    <Button
+        android:id="@+id/btnPlay"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="ИГРАТЬ"
+        android:textSize="18sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/card_background"
+        android:textColor="@color/primary_text" />
+
+    <Button
+        android:id="@+id/btnSettings"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="НАСТРОЙКИ"
+        android:textSize="18sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/card_background"
+        android:textColor="@color/primary_text" />
+
+    <Button
+        android:id="@+id/btnExit"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="ВЫХОД"
+        android:textSize="18sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:backgroundTint="@color/card_background"
+        android:textColor="@color/primary_text" />
+
+</LinearLayout>

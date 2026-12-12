@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="lcd_background">#94A878</color>
+    <color name="pixel_on">#1A1A1A</color>
+    <color name="pixel_off">#8A9A6A</color>
+    <color name="case_body">#BDBDBD</color> <!-- Industrial Grey (Original Console Style) -->
+    <color name="menu_background">#EEEEEE</color> <!-- Better contrast for white cards -->
+    <color name="card_background">#FFFFFF</color> <!-- White for Light Theme -->
+    <color name="accent_color">#F57C00</color> <!-- Stronger orange for readability in light mode -->
+    <color name="primary_text">#212121</color>
+    <color name="secondary_text">#616161</color>
+    <color name="button_background">#333333</color>
+    <color name="button_rotate">#AA0000</color>
+    <color name="button_rotate_stroke">#770000</color>
+</resources>

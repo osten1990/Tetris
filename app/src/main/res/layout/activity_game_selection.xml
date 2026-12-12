@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/menu_background"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ВЫБОР ИГРЫ"
+        android:textColor="@color/primary_text"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Button android:id="@+id/btnGameA" android:layout_width="match_parent" android:layout_height="60dp"
+                android:text="A: БЛОКИ" android:layout_marginBottom="8dp" android:gravity="start|center_vertical" android:paddingStart="24dp"
+                android:backgroundTint="@color/card_background" android:textColor="@color/primary_text"
+                android:maxLines="1" android:ellipsize="end" />
+
+            <Button android:id="@+id/btnGameB" android:layout_width="match_parent" android:layout_height="60dp"
+                android:text="B: ЗМЕЙКА" android:layout_marginBottom="8dp" android:gravity="start|center_vertical" android:paddingStart="24dp"
+                android:backgroundTint="@color/card_background" android:textColor="@color/primary_text"
+                android:maxLines="1" android:ellipsize="end" />
+
+            <Button android:id="@+id/btnGameC" android:layout_width="match_parent" android:layout_height="60dp"
+                android:text="C: ГОНКИ" android:layout_marginBottom="8dp" android:gravity="start|center_vertical" android:paddingStart="24dp"
+                android:backgroundTint="@color/card_background" android:textColor="@color/primary_text"
+                android:maxLines="1" android:ellipsize="end" />
+
+            <Button android:id="@+id/btnGameD" android:layout_width="match_parent" android:layout_height="60dp"
+                android:text="D: ТАНЧИКИ" android:layout_marginBottom="8dp" android:gravity="start|center_vertical" android:paddingStart="24dp"
+                android:backgroundTint="@color/card_background" android:textColor="@color/primary_text"
+                android:maxLines="1" android:ellipsize="end" />
+
+            <Button android:id="@+id/btnGameE" android:layout_width="match_parent" android:layout_height="60dp"
+                android:text="E: ТЕННИС" android:layout_marginBottom="8dp" android:gravity="start|center_vertical" android:paddingStart="24dp"
+                android:backgroundTint="@color/card_background" android:textColor="@color/primary_text"
+                android:maxLines="1" android:ellipsize="end" />
+
+            <Button android:id="@+id/btnGameF" android:layout_width="match_parent" android:layout_height="60dp"
+                android:text="F: АРКАНОИД" android:layout_marginBottom="8dp" android:gravity="start|center_vertical" android:paddingStart="24dp"
+                android:backgroundTint="@color/card_background" android:textColor="@color/primary_text"
+                android:maxLines="1" android:ellipsize="end" />
+
+            <Button android:id="@+id/btnGameG" android:layout_width="match_parent" android:layout_height="60dp"
+                android:text="G: КОСМИЧЕСКИЙ БОЙ" android:layout_marginBottom="8dp" android:gravity="start|center_vertical" android:paddingStart="24dp"
+                android:backgroundTint="@color/card_background" android:textColor="@color/primary_text"
+                android:maxLines="1" android:ellipsize="end" />
+
+            <Button android:id="@+id/btnGameH" android:layout_width="match_parent" android:layout_height="60dp"
+                android:text="H: ПЕРЕПРАВА" android:layout_marginBottom="8dp" android:gravity="start|center_vertical" android:paddingStart="24dp"
+                android:backgroundTint="@color/card_background" android:textColor="@color/primary_text"
+                android:maxLines="1" android:ellipsize="end" />
+
+            <Button android:id="@+id/btnGameI" android:layout_width="match_parent" android:layout_height="60dp"
+                android:text="I: ЗАПОЛНЕНИЕ" android:layout_marginBottom="8dp" android:gravity="start|center_vertical" android:paddingStart="24dp"
+                android:backgroundTint="@color/card_background" android:textColor="@color/primary_text"
+                android:maxLines="1" android:ellipsize="end" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="НАЗАД"
+        android:backgroundTint="@color/card_background"
+        android:textColor="@color/primary_text"
+        android:layout_marginTop="16dp"
+        android:maxLines="1"
+        android:ellipsize="end" />
+
+</LinearLayout>

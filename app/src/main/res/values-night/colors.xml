@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="menu_background">#000000</color>
+    <color name="card_background">#1E1E1E</color>
+    <color name="primary_text">#EDEDED</color>
+    <color name="secondary_text">#B0B0B0</color>
+    <color name="case_body">#37393B</color> <!-- Dark Graphite for Case -->
+    <color name="button_background">#252525</color> <!-- Slightly lighter for better contrast on #1E1E1E -->
+    <color name="accent_color">#FFD54F</color> <!-- Classic Yellow for Dark mode -->
+</resources>
